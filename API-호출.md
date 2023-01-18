@@ -1,4 +1,4 @@
-## API 호출
+## 1. API 호출
 
 `axios`를 이용해서 json-server에 API를 호출했습니다.
 
