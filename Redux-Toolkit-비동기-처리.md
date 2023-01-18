@@ -1,4 +1,4 @@
-## 댓글 리스트
+## 1. 댓글 리스트
 
 `redux-toolkit`을 이용해 `createAsyncThunk` api를 호출했습니다.  
 댓글을 불러오는 작업을 수행했습니다.
@@ -35,7 +35,7 @@ export default commentsSlice.reducer;
 
 <br/>
 
-## 페이지네이션
+## 2. 페이지네이션
 
 totalPage와 currentPage를 설정했습니다.
 
