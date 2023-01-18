@@ -35,7 +35,28 @@ export default commentsSlice.reducer;
 
 <br/>
 
-## dd
+## 페이지네이션
+
+totalPage와 currentPage를 설정했습니다.
 
 ```tsx
+const initialState: PageState = { totalPage: 1, currentPage: 1 };
+
+const pageSlice = createSlice({
+  name: 'page',
+  initialState,
+  reducers: {
+    setTotalPage: (state, action: PayloadAction<{ totalPage: number }>) => {
+      state.totalPage = action.payload.totalPage;
+    },
+    setCurrentPage: (state, action: PayloadAction<{ currentPage: number }>) => {
+      state.currentPage = action.payload.currentPage;
+    },
+  },
+});
+
+export const { setTotalPage, setCurrentPage } = pageSlice.actions;
+export const totalPage = (state: RootState) => state.pageSlice.totalPage;
+export const currnetPage = (state: RootState) => state.pageSlice.currentPage;
+export default pageSlice.reducer;
 ```
