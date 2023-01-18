@@ -1,5 +1,7 @@
 ## 댓글 리스트
 
+redux-toolkit을 이용해 createAsyncThunk api를 호출했습니다.
+
 ```tsx
 export const getAllCommentsData = createAsyncThunk(
   'getAllCommentsData',
